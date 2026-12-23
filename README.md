@@ -3,7 +3,7 @@
 <p align="center">Local prompt linter, meta-optimizer, verifier, and MCP server using the Python 3.9+ standard library.</p>
 
 <p align="center">
-<a href="https://github.com/1nc0gn30/promptmaster-studio/actions/workflows/ci.yml"><img src="https://github.com/1nc0gn30/promptmaster-studio/actions/workflows/ci.yml/badge.svg?style=flat-square" alt="CI" /></a>
+<a href="https://github.com/NullAITech/promptmaster-studio/actions/workflows/ci.yml"><img src="https://github.com/NullAITech/promptmaster-studio/actions/workflows/ci.yml/badge.svg?style=flat-square" alt="CI" /></a>
 <a href="https://www.python.org/downloads/"><img src="https://img.shields.io/badge/python-3.9%2B-blue?style=flat-square" alt="Python 3.9+" /></a>
 <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-yellow?style=flat-square" alt="MIT" /></a>
 <a href="pyproject.toml"><img src="https://img.shields.io/badge/dependencies-0-success?style=flat-square" alt="dependencies: 0" /></a>
@@ -16,7 +16,7 @@
 ## 30-Second Quickstart
 
 ```bash
-git clone https://github.com/1nc0gn30/promptmaster-studio.git
+git clone https://github.com/NullAITech/promptmaster-studio.git
 cd promptmaster-studio
 python3 -m pip install -e ".[dev]"
 promptmaster lint "Summarize this document if possible."
